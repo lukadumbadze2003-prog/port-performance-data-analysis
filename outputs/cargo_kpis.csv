@@ -1,0 +1,41 @@
+year,port,vessel_type,cargo_unit,calls,cargo_volume,service_hours,cargo_per_berth_hour
+2024,Batumi,Container,TEU,55,37383,1509.5833,24.7638
+2024,Batumi,Dry bulk,tonnes,47,622356,1274.6333,488.2628
+2024,Batumi,General cargo,tonnes,48,277623,1303.3833,213.0018
+2024,Batumi,Tanker,tonnes,41,605580,900.7500,672.3064
+2024,Burgas,Container,TEU,44,30495,1174.8500,25.9565
+2024,Burgas,Dry bulk,tonnes,44,486843,1041.0000,467.6686
+2024,Burgas,General cargo,tonnes,52,288076,1360.3500,211.7661
+2024,Burgas,Tanker,tonnes,53,1024939,1613.1333,635.3715
+2024,Constanta,Container,TEU,48,31215,1221.5667,25.5533
+2024,Constanta,Dry bulk,tonnes,40,489049,1029.7667,474.9124
+2024,Constanta,General cargo,tonnes,49,269060,1300.3167,206.9188
+2024,Constanta,Tanker,tonnes,42,757102,1177.7167,642.8558
+2024,Poti,Container,TEU,48,36341,1391.7833,26.1111
+2024,Poti,Dry bulk,tonnes,50,819163,1612.1500,508.1184
+2024,Poti,General cargo,tonnes,46,265220,1367.5000,193.9452
+2024,Poti,Tanker,tonnes,40,625312,931.5833,671.2357
+2024,Varna,Container,TEU,48,33984,1381.8333,24.5934
+2024,Varna,Dry bulk,tonnes,43,600115,1231.0000,487.5020
+2024,Varna,General cargo,tonnes,46,250303,1289.1667,194.1588
+2024,Varna,Tanker,tonnes,44,540999,842.0833,642.4530
+2025,Batumi,Container,TEU,46,33732,1280.1833,26.3494
+2025,Batumi,Dry bulk,tonnes,45,507168,1072.6167,472.8325
+2025,Batumi,General cargo,tonnes,39,186935,899.8667,207.7363
+2025,Batumi,Tanker,tonnes,42,790454,1148.0500,688.5188
+2025,Burgas,Container,TEU,46,32538,1263.6667,25.7489
+2025,Burgas,Dry bulk,tonnes,40,522706,1086.5333,481.0768
+2025,Burgas,General cargo,tonnes,48,282211,1320.1167,213.7773
+2025,Burgas,Tanker,tonnes,46,795174,1245.3000,638.5401
+2025,Constanta,Container,TEU,40,24902,995.0667,25.0255
+2025,Constanta,Dry bulk,tonnes,33,518151,1005.6167,515.2570
+2025,Constanta,General cargo,tonnes,52,297798,1456.3833,204.4778
+2025,Constanta,Tanker,tonnes,37,602725,920.1000,655.0647
+2025,Poti,Container,TEU,36,20911,838.0833,24.9510
+2025,Poti,Dry bulk,tonnes,46,578381,1178.6833,490.7009
+2025,Poti,General cargo,tonnes,55,274323,1407.7000,194.8732
+2025,Poti,Tanker,tonnes,39,636399,971.9500,654.7652
+2025,Varna,Container,TEU,55,33465,1257.6167,26.6099
+2025,Varna,Dry bulk,tonnes,42,557269,1114.2833,500.1143
+2025,Varna,General cargo,tonnes,46,253100,1252.4833,202.0785
+2025,Varna,Tanker,tonnes,39,675170,961.9000,701.9129
